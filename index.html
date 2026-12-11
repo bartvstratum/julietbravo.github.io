@@ -10,18 +10,39 @@
 	<meta name="description" content="">
 	<link rel="shortcut icon" href="favicon.ico"> 
 	
-	<!-- Google Fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900" rel="stylesheet">
-	
 	<!-- FontAwesome JS-->
 	<script defer src="assets/fontawesome/js/all.min.js"></script>
 	
 	<!-- Theme CSS -->  
 	<link id="theme-style" rel="stylesheet" href="assets/css/devresume.css">
+	<link rel="stylesheet" href="assets/css/cloudysky.css">
+
+	<style>
+		.blog-banner {
+			background: #f86d5b;
+			color: #fff;
+			text-align: center;
+			padding: 0.75rem 1rem;
+			font-size: 1rem;
+		}
+		.blog-banner a {
+			color: #fff;
+			font-weight: bold;
+			text-decoration: underline;
+			text-decoration-color: rgba(255, 255, 255, 0.5);
+		}
+		.blog-banner a:hover {
+			text-decoration-color: #fff;
+		}
+	</style>
 
 </head> 
 
 <body>
+
+	<div class="blog-banner">
+		<i class="fas fa-blog me-2"></i>Personal blog: <a href="https://www.cloudysky.cc">www.cloudysky.cc</a>
+	</div>
 	
 	<div class="main-wrapper">
 		<div class="container px-3 px-lg-5">
@@ -79,7 +100,7 @@
 										<h4 class="item-title col-12 col-md-6 col-lg-8 mb-2 mb-md-0">MicroHH</h4>
 									</div>
 									<div class="item-content">
-                                        <p>MicroHH is a computational fluid dynamics code, designed for <a href="https://en.wikipedia.org/wiki/Direct_numerical_simulation">DNS</a> and <a href="https://en.wikipedia.org/wiki/Large_eddy_simulation">LES</a> studies of turbulent flows in the atmosphere. The model was created from scratch in C++, with the goal of being a fast and massively parallel code, capable of running on more than 32'000 CPU cores. It can also run on <a href="https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units">Graphical Processing Units (GPUs)</a> using NVIDIA's CUDA-C++ language. The current version supports a wide variety of setups, ranging from DNS of neutral channel flows, to nested LESs of real weather including (3D) radiation, microphysics, land-atmosphere interactions, and non-linear chemistry. The 1.0 release of MicroHH is described in <a href="https://doi.org/10.5194/gmd-10-3145-2017">van Heerwaarden et al. (2017)</a>.</p>
+                                        <p>MicroHH is a computational fluid dynamics code, designed for <a href="https://en.wikipedia.org/wiki/Direct_numerical_simulation">DNS</a> and <a href="https://en.wikipedia.org/wiki/Large_eddy_simulation">LES</a> studies of turbulent flows in the atmosphere. The model was created from scratch in C++, with the goal of being a fast and massively parallel code, capable of running on more than 32'000 CPU cores. The latest version is written in <a href="https://kokkos.org">Kokkos</a>, and runs on multiple CPUs with MPI and OpenMP, and on multiple <a href="https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units">GPUs</a> from NVIDIA, AMD, and Intel. The current version supports a wide variety of setups, ranging from DNS of neutral channel flows, to two-way nested LESs of real weather including (3D) radiation, warm and mixed-phase cloud microphysics, aerosols, non-linear chemistry, land-atmosphere interactions, and wildfire spread. The 1.0 release of MicroHH is described in <a href="https://doi.org/10.5194/gmd-10-3145-2017">van Heerwaarden et al. (2017)</a>.</p>
 
                                         <p>To simulate real-life weather in MicroHH, we developed an open-source Python package called (LS)²D. This package provides a one-way coupling between the global ERA5 reanalysis and MicroHH. For further details, see <a href="https://doi.org/10.1029/2023MS003750">van Stratum et al. (2023)</a>.</p>
 
@@ -88,24 +109,6 @@
 								</div><!--//item-->
 												
 							</section><!--//work-section-->
-
-
-
-							<section class="project-section py-3">
-								<h3 class="text-uppercase resume-section-heading mb-4">Projects</h3>
-
-								<div class="item mb-3">
-									<div class="item-content">
-                                       	<ul class="resume-list">
-                                            <li class="mt-1"><a href="https://chiel.cloud/Projects/SLOCS">Shedding Light on Cloud Shadows (SLOCS)</a></li>
-                                            <li class="mt-1"><a href="https://www.ecmwf.int/en/about/media-centre/news/2023/project-improve-transport-modelling-atmospheric-composition-tracers">Carbon Atmospheric Tracer Research to Improve Numerics and Evaluation (CATRINE)</a></li>
-                                            <li class="mt-1"><a href="https://www.wur.nl/en/project/soilprom-modelling-pollutant-transport-across-the-soil-water-atmosphere-continuum-and-impacts-on-ecosystem-services.htm">Modelling pollutant transport across the soil-water-atmosphere continuum, and impacts on ecosystem services (SOILPROM)</a></li>
-                                            <li class="mt-1"><a href="https://www.paucostafoundation.org/en/proyectos/ewed/">Extreme Wildfire Data Hub for Improved Decision Making (EWED)</a></li>
-										</ul>
-									</div>
-								</div><!--//item-->
-
-							</section><!--//project-section-->	
 
 
 							<section class="project-section py-3">
@@ -185,7 +188,7 @@
 
 									<ul class="list-unstyled resume-skills-list">
                                         <li class="mb-1"><a href="https://github.com/bartvstratum/">Github profile</a></li>
-                                        <li class="mb-1"><a href="https://vimeo.com/bvstratum">Personal Vimeo channel</a><li>
+                                        <li class="mb-1"><a href="https://vimeo.com/bvstratum">Personal Vimeo channel</a></li>
                                         <li class="mb-1"><a href="https://vimeo.com/channels/microhh">MicroHH Vimeo channel</a></li>
                                         <li class="mb-1"><a href="https://www.komoot.com/user/818183305888">Komoot (cycling) profile</a></li>
 									</ul>
