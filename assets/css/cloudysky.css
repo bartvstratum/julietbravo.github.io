@@ -1,0 +1,96 @@
+/* Overrides on top of devresume.css, after the theme of www.cloudysky.cc:
+   Source Sans 3 / Source Serif 4, navy text, coral accent. */
+
+@font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 200 900; font-display: swap; src: url('../fonts/source-serif-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 200 900; font-display: swap; src: url('../fonts/source-sans-normal.woff2') format('woff2'); }
+
+:root {
+	--cs-text: #00052b;
+	--cs-accent: #f86d5b;
+	--cs-accent-dark: #e0503d;
+	--cs-muted: #6b6f85;
+	--cs-sans: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--cs-serif: 'Source Serif 4', Georgia, serif;
+
+	--bs-primary: var(--cs-accent);
+	--bs-primary-rgb: 248, 109, 91;
+	--bs-body-color: var(--cs-text);
+	--bs-body-color-rgb: 0, 5, 43;
+	--bs-body-font-family: var(--cs-sans);
+	--bs-link-color: var(--cs-accent);
+	--bs-link-hover-color: var(--cs-accent-dark);
+}
+
+body {
+	font-family: var(--cs-sans);
+	color: var(--cs-text);
+}
+
+/* Links: coral, underline on hover only (as on the blog) */
+a { color: var(--cs-accent); text-decoration: none; }
+a:hover { color: var(--cs-accent-dark); text-decoration: underline; }
+
+/* Headings: serif, navy */
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+	font-family: var(--cs-serif);
+	font-weight: 600;
+	color: var(--cs-text);
+}
+
+.resume-name {
+	font-family: var(--cs-serif);
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	color: var(--cs-text);
+}
+
+/* Section headings as on the blog: serif, normal case, navy, short coral line above */
+.resume-section-heading,
+.resume-section-heading.text-uppercase {
+	font-family: var(--cs-serif);
+	font-weight: 600;
+	font-size: 1.75rem;
+	letter-spacing: -0.01em;
+	text-transform: none !important;
+	color: var(--cs-text);
+	padding-left: 0;
+}
+.resume-section-heading:before {
+	display: block;
+	position: static;
+	width: 3rem;
+	height: 3px;
+	border-radius: 2px;
+	background: var(--cs-accent);
+	margin-bottom: 0.9rem;
+}
+
+/* Contact links next to the name */
+a.resume-link { color: var(--cs-text); }
+a.resume-link:hover { color: var(--cs-accent); }
+
+a.theme-link { color: var(--cs-text); }
+a.theme-link:hover {
+	color: var(--cs-accent);
+	text-decoration-color: rgba(248, 109, 91, 0.8);
+}
+
+.text-muted { color: var(--cs-muted) !important; }
+
+/* Text sizes as on the blog (17px body text) */
+body { font-size: 1.0625rem; line-height: 1.6; }
+.resume-contact { font-size: 1rem; }
+.resume-intro,
+.resume-main .item-content,
+.resume-aside .item,
+.resume-education-list,
+.resume-awards-list,
+.resume-lang-list,
+.resume-interests-list,
+.resume-social-list { font-size: 1.0625rem; }
+.resume-main .item-title,
+.resume-aside .item-title { font-size: 1.35rem; }
+.resume-main .item-meta,
+.resume-degree-time-org,
+.resume-degree-time { font-size: 0.9rem; color: var(--cs-muted); }
+small, .small { font-size: 0.85rem; }
